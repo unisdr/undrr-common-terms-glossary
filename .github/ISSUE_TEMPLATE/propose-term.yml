@@ -1,0 +1,38 @@
+name: Propose a term
+description: Suggest a new term for the UNDRR Common Terms Glossary
+labels: ["term proposal"]
+body:
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      description: The term or phrase to add
+      placeholder: e.g. "disaster risk reduction"
+    validations:
+      required: true
+  - type: textarea
+    id: definition
+    attributes:
+      label: Working definition
+      description: A draft definition or description of this term. If it comes from an existing source (e.g. Sendai Framework), note that here.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why this term?
+      description: Why should this term be in the shared glossary? Where does it appear across UNDRR's work?
+    validations:
+      required: false
+  - type: dropdown
+    id: component
+    attributes:
+      label: Which Weblate component(s)?
+      description: Where should this term live? See the README for guidance.
+      multiple: true
+      options:
+        - "glossary (short term + translation)"
+        - "prod (full definition)"
+        - "Not sure"
+    validations:
+      required: false

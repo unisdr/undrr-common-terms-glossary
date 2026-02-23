@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Internal implementation tracking
+    url: https://gitlab.com/undrr/web-backlog/-/issues
+    about: For internal task tracking and implementation work, use the GitLab web-backlog
+  - name: Translate terms on Weblate
+    url: https://tools.undrr.org/weblate/projects/common/
+    about: To contribute translations directly, go to the Weblate project
